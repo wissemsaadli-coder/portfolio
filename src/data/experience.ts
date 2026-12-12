@@ -1,0 +1,53 @@
+export const experiences = [
+  {
+    role: "Web Developer & SOC analyst (SOC Team)",
+    company: "Vermeg for Banking and Insurance Software",
+    period: "2025 — Present",
+    location: "Tunis, Tunisia",
+    highlights: [
+      "Operate as SOC Analyst and developer: SIEM monitoring (Splunk, LogRhythm), alert triage, incident investigation, and malicious activity analysis.",
+      "Perform Active Directory support (account unblocking, user management) and day-to-day IT support for security operations.",
+      "Built a full-stack application used by the SOC team leader as SPOC to manage external service provider integrations.",
+      "Designed an MSP management platform tracking Jira tickets, provider penalties, and SLA metrics (MTTD/MTTR) with automated threshold notifications.",
+      "Built secure, real-time SOC web applications; developed RESTful APIs and integrated Datadog, Dynatrace, Nagios, and Jira.",
+      "Manage Datadog invoice administration and serve as direct client contact via phone and meetings.",
+      "Automated incident response workflows, reducing manual effort by ~70%; built dashboards and reporting for security metrics.",
+    ],
+    tags: ["SOC", "SIEM", "MERN", "TypeScript", "Datadog", "Jira", "Automation"],
+  },
+  {
+    role: "Software Developer Intern",
+    company: "Vermeg for Banking and Insurance Software",
+    period: "Jan. 2024 — Feb. 2024",
+    location: "Tunis, Tunisia",
+    highlights: [
+      "Developed scripts and API integrations supporting SOC reporting and automation.",
+      "Improved data flow between monitoring tools and Jira.",
+    ],
+    tags: ["API", "Automation", "Jira"],
+  },
+  {
+    role: "Full-Stack Web Developer Intern",
+    company: "Charles Baudelaire",
+    period: "Feb. 2023 — Jun. 2023",
+    location: "Gafsa, Tunisia",
+    highlights: ["Built a full-stack MERN platform with responsive interfaces and RESTful APIs."],
+    tags: ["MERN", "REST API"],
+  },
+  {
+    role: "Web Developer Intern",
+    company: "Tadeco Group",
+    period: "Jan. 2023 — Feb. 2023",
+    location: "Ariana, Tunisia",
+    highlights: ["Developed a booking website (MERN) with API design and Git-based team collaboration."],
+    tags: ["MERN", "Git"],
+  },
+  {
+    role: "Mobile Developer Intern",
+    company: "Express Display",
+    period: "Jul. 2022 — Aug. 2022",
+    location: "Ariana, Tunisia",
+    highlights: ["Developed a React Native ticketing app with authentication and UI."],
+    tags: ["React Native", "Auth"],
+  },
+];
